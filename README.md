@@ -1,44 +1,109 @@
-<h1 align="center">Hi 👋, I'm Madhumithra</h1>
-<h3 align="center">A passionate AI & ML Enthusiast from India</h3>
+# 👋 Hi, I'm Madhumithra!
 
+### AI & Machine Learning Enthusiast | B.Tech AI & Data Science Student
 
-<img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" width="500">
-<br><br>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Practical+Machine+Learning+Solutions;Learning+by+Building+and+Experimenting;Turning+Ideas+into+Technology](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Exploring+Artificial+Intelligence;Building+Practical+Machine+Learning+Solutions;Learning+by+Building+and+Experimenting;Turning+Ideas+into+Technology)" alt="Typing SVG" /> \</p>
 
+\<p align="center">   \<img src="[https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif](https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif)" width="350" alt="Coding animation"/> \</p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=madhumith-tech" alt="madhumith-tech" /></a> </p>
+---
 
-- 🌱 I’m currently learning **Python, NumPy, Pandas, Statistics, Machine Learning, Scikit-learn, Data Structures & Algorithms, C, C++, Java, SQL & DBMS**
+## 🚀 About Me
 
-- 🤖 I’m currently exploring **Linear Regression, Polynomial Regression, Ridge, Lasso, k-NN, SVM, Decision Trees, Classification, Data Preprocessing & Model Evaluation**
+- 🎓 Pursuing **B.Tech in Artificial Intelligence & Data Science**
+- 🤖 Interested in **Machine Learning, Artificial Intelligence and Data Science**
+- 🧠 Exploring ML algorithms, statistical concepts and model evaluation.
+- 💻 Strengthening my foundations in **Python, DSA, SQL and problem-solving**.
+- 🛠️ Interested in building practical projects that solve real-world problems.
+- 🎤 Enjoy public speaking, hosting technical events and collaborating with communities.
+- 🌱 Believe in continuous learning, experimentation and building things that matter.
 
-- 💬 Ask me about **Python, NumPy, Pandas, SQL, HTML, CSS, JavaScript, Public Speaking & Tech Events 🎤**
+---
 
-- 📫 How to reach me
--       📧 Email:madhumithrathangaraj@gmail.com
+## 🧠 Currently Exploring
 
-- ⚡ Fun fact **😄 I think I’m funny and I love hosting events & exploring new things !**
+| Area             | Concepts                                     |
+| ---------------- | -------------------------------------------- |
+| Machine Learning | Linear & Polynomial Regression, Ridge, Lasso |
+| Classification   | k-NN, SVM, Decision Trees                    |
+| Data Science     | Data Preprocessing, EDA, Statistics          |
+| Model Evaluation | Performance Metrics, Model Validation        |
+| Programming      | Python, C, C++, Java                         |
+| Core CS          | DSA, SQL, DBMS                               |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/madhumithra-thangaraj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="madhumithra-thangaraj" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/alone_soul_248" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="alone_soul_248" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/madhumithrathan1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="madhumithrathan1" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/alone_warrior_248" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="alone_warrior_248" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://numpy.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> 
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> 
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikit-learn/scikit-learn-original.svg" alt="scikit-learn" width="40" height="40"/> </a> 
-<a href="https://matplotlib.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/> </a> 
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-<a href="https://www.java.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-<a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> 
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-<a href="https://github.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40"/> </a>
-<a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/> </a>
-</p>
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,cpp,java](https://skillicons.dev/icons?i=python,c,cpp,java)" />
+\</p>
+
+### AI / ML & Data Science
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn](https://skillicons.dev/icons?i=numpy,pandas,sklearn)" />
+\</p>
+
+### Database & Web Technologies
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,html,css,js](https://skillicons.dev/icons?i=mysql,html,css,js)" />
+\</p>
+
+### Tools & Platforms
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,pycharm](https://skillicons.dev/icons?i=git,github,vscode,pycharm)" />
+\</p>
+
+---
+
+## 💡 What I'm Working Towards
+
+- Building end-to-end Machine Learning projects.
+- Improving problem-solving and DSA skills.
+- Exploring real-world applications of AI.
+- Contributing to collaborative and open-source projects.
+- Growing as an engineer through projects, hackathons and experimentation.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=madhumith-tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=madhumith-tech\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=madhumith-tech&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=madhumith-tech\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=madhumith-tech&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=madhumith-tech\&theme=tokyonight\&hide_border=true)" width="70%"/>
+\</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=madhumith-tech&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=madhumith-tech\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" width="100%"/>
+\</p>
+
+---
+
+## 🤝 Let's Connect!
+
+\<p align="center">   \<a href="[https://linkedin.com/in/madhumithra-thangaraj](https://linkedin.com/in/madhumithra-thangaraj)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="[https://www.codechef.com/users/alone_soul_248](https://www.codechef.com/users/alone_soul_248)">     \<img src="[https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge&logo=codechef](https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge\&logo=codechef)"/>   \</a>   \<a href="[https://leetcode.com/alone_warrior_248](https://leetcode.com/alone_warrior_248)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)"/>   \</a>   \<a href="[https://www.hackerrank.com/madhumithrathan1](https://www.hackerrank.com/madhumithrathan1)">     \<img src="[https://img.shields.io/badge/HackerRank-Profile-green?style=for-the-badge&logo=hackerrank](https://img.shields.io/badge/HackerRank-Profile-green?style=for-the-badge\&logo=hackerrank)"/>   \</a> \</p>
+
+\<p align="center">   📧 \<a href="mailto\:madhumithrathangaraj\@gmail.com">madhumithrathangaraj\@gmail.com\</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Building my skills, one project and one problem at a time."\</i> 🚀
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=madhumith-tech&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=madhumith-tech\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile views"/>
+\</p>
